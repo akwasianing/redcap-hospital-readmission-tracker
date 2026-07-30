@@ -1,0 +1,7 @@
+{
+  "synthetic_records": 1200,
+  "synthetic_readmission_rate": 0.1917,
+  "redcap_fields": 36,
+  "redcap_instruments": 4,
+  "privacy": "All records are synthetic."
+}
